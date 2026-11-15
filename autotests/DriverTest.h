@@ -29,6 +29,8 @@ private Q_SLOTS:
     void initTestCase();
     void testDriverManager();
     void testSqliteDriver();
+    void testOldDriverIds_data();
+    void testOldDriverIds();
     void cleanupTestCase();
 private:
     KDbTestUtils utils;

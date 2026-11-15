@@ -155,12 +155,27 @@ QStringList DriverManagerInternal::driverIds()
     return m_driversMetaData.keys();
 }
 
+//! Driver ids used to come from the plugin metadata, for example "org.kde.kdb.sqlite".
+//! KF6 takes the id from the plugin file name ("kdb_sqlitedriver"); translate old ids for existing apps and warn.
+static QString currentDriverId(const QString &id)
+{
+    const QString lowerId = id.toLower();
+    const QLatin1String oldPrefix("org.kde.kdb.");
+    if (lowerId.startsWith(oldPrefix)) {
+        const QString driverId = QLatin1String("kdb_") + lowerId.mid(oldPrefix.size()) + QLatin1String("driver");
+        kdbWarning().noquote() << QStringLiteral("Driver id \"%1\" is deprecated, use \"%2\"").arg(id, driverId);
+        return driverId;
+    }
+    return lowerId;
+}
+
 const KDbDriverMetaData* DriverManagerInternal::driverMetaData(const QString &id)
 {
     if (!lookupDrivers()) {
         return nullptr;
     }
-    const KDbDriverMetaData *metaData = m_driversMetaData.value(id.toLower());
+    const QString driverId = currentDriverId(id);
+    const KDbDriverMetaData *metaData = m_driversMetaData.value(driverId);
     if (!metaData || m_result.isError()) {
         m_result = KDbResult(ERR_DRIVERMANAGER,
                              tr("Could not find database driver \"%1\".").arg(id));
@@ -199,20 +214,21 @@ KDbDriver* DriverManagerInternal::driver(const QString& id)
     clearResult();
     drivermanagerDebug() << "loading" << id;
 
+    const QString driverId = currentDriverId(id);
     KDbDriver *driver = nullptr;
     if (!id.isEmpty()) {
-        driver = m_drivers.value(id.toLower());
+        driver = m_drivers.value(driverId);
     }
     if (driver)
         return driver; //cached
 
-    if (!m_driversMetaData.contains(id.toLower())) {
+    if (!m_driversMetaData.contains(driverId)) {
         m_result = KDbResult(ERR_DRIVERMANAGER,
                              tr("Could not find database driver \"%1\".").arg(id));
         return nullptr;
     }
 
-    const KDbDriverMetaData *metaData = m_driversMetaData.value(id.toLower());
+    const KDbDriverMetaData *metaData = m_driversMetaData.value(driverId);
     KPluginFactory::Result<KDbDriver> pluginResult = KPluginFactory::instantiatePlugin<KDbDriver>(*metaData);
 
     if (!pluginResult) {
@@ -225,7 +241,7 @@ KDbDriver* DriverManagerInternal::driver(const QString& id)
     } else {
         auto driver = pluginResult.plugin;
         driver->setMetaData(metaData);
-        m_drivers.insert(id.toLower(), driver);
+        m_drivers.insert(driverId, driver);
         return driver;
     }
 }

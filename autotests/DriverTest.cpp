@@ -19,6 +19,11 @@
 
 #include "DriverTest.h"
 
+#include <KDbDriver>
+#include <KDbDriverManager>
+#include <KDbDriverMetaData>
+
+#include <QRegularExpression>
 #include <QTest>
 
 QTEST_GUILESS_MAIN(DriverTest)
@@ -35,6 +40,51 @@ void DriverTest::testDriverManager()
 void DriverTest::testSqliteDriver()
 {
     QVERIFY(utils.testSqliteDriver());
+}
+
+void DriverTest::testOldDriverIds_data()
+{
+    QTest::addColumn<QString>("id");
+    QTest::addColumn<QString>("expectedId");
+    // The id named in the deprecation warning; empty if no warning is expected.
+    QTest::addColumn<QString>("warnedId");
+    QTest::newRow("current id") << "kdb_sqlitedriver" << "kdb_sqlitedriver" << QString();
+    QTest::newRow("current id, upper case") << "KDB_SQLITEDRIVER" << "kdb_sqlitedriver" << QString();
+    QTest::newRow("old id") << "org.kde.kdb.sqlite" << "kdb_sqlitedriver" << "kdb_sqlitedriver";
+    QTest::newRow("old id, upper case") << "ORG.KDE.KDB.SQLITE" << "kdb_sqlitedriver" << "kdb_sqlitedriver";
+    QTest::newRow("old id, unknown driver") << "org.kde.kdb.nosuch" << QString() << "kdb_nosuchdriver";
+    QTest::newRow("old prefix only") << "org.kde.kdb." << QString() << "kdb_driver";
+    QTest::newRow("empty id") << QString() << QString() << QString();
+}
+
+void DriverTest::testOldDriverIds()
+{
+    QFETCH(QString, id);
+    QFETCH(QString, expectedId);
+    QFETCH(QString, warnedId);
+    KDbDriverManager manager;
+    if (!warnedId.isEmpty()) {
+        // One warning from driverMetaData(), one from driver().
+        const QString warning = QStringLiteral("Driver id \"%1\" is deprecated, use \"%2\"").arg(id, warnedId);
+        QTest::ignoreMessage(QtWarningMsg, qPrintable(warning));
+        QTest::ignoreMessage(QtWarningMsg, qPrintable(warning));
+    } else {
+#if QT_VERSION >= QT_VERSION_CHECK(6, 3, 0)
+        QTest::failOnWarning(QRegularExpression(QStringLiteral("deprecated")));
+#endif
+    }
+    const KDbDriverMetaData *metaData = manager.driverMetaData(id);
+    KDbDriver *driver = manager.driver(id);
+    if (expectedId.isEmpty()) {
+        QVERIFY(!metaData);
+        QVERIFY(!driver);
+        QVERIFY(manager.result().isError());
+    } else {
+        QVERIFY(metaData);
+        QCOMPARE(metaData->id(), expectedId);
+        QVERIFY(driver);
+        QCOMPARE(driver->metaData()->id(), expectedId);
+    }
 }
 
 void DriverTest::cleanupTestCase()
