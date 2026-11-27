@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-10-16 19:56+0300\n"
+"PO-Revision-Date: 2026-11-26 17:22+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: expression/KDbBinaryExpression.cpp:64
 msgctxt "KDbBinaryExpressionData|"
@@ -1112,12 +1112,12 @@ msgstr "Tarih/zaman içinde beklenmedik karakter %1"
 #: parser/generated/sqlscanner.cpp:1404
 msgctxt "KDbParser|"
 msgid "Invalid string"
-msgstr "Geçersiz karakter dizisi"
+msgstr "Geçersiz karakter dizgesi"
 
 #: parser/generated/sqlscanner.cpp:1405
 msgctxt "KDbParser|"
 msgid "Invalid character in string"
-msgstr "Karakter dizisindeki geçersiz karakter"
+msgstr "Karakter dizgesindeki geçersiz karakter"
 
 #: parser/generated/sqlscanner.cpp:1421
 msgctxt "KDbParser|"
