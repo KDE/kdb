@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-26 17:22+0300\n"
+"PO-Revision-Date: 2026-12-05 21:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1143,7 +1143,7 @@ msgstr "tanımlayıcı gerekli"
 #: parser/KDbParser_p.cpp:215 parser/KDbParser_p.cpp:219
 msgctxt "KDbParser|"
 msgid "Syntax Error"
-msgstr "Sözdizimi Hatası"
+msgstr "Söz Dizimi Hatası"
 
 #: parser/KDbParser_p.cpp:216
 #, qt-format
@@ -1154,7 +1154,7 @@ msgstr "“%1”, ayrılmış bir anahtar sözcüktür."
 #: parser/KDbParser_p.cpp:220
 msgctxt "KDbParser|"
 msgid "Syntax error."
-msgstr "Sözdizimi hatası."
+msgstr "Söz dizimi hatası."
 
 #: parser/KDbParser_p.cpp:224 parser/KDbParser_p.cpp:254
 #: parser/KDbParser_p.cpp:273
