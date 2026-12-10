@@ -39,19 +39,19 @@ msgstr ""
 "Não foi possível remover o arquivo \"%1\". Verifique as permissões do "
 "arquivo e se ele já está aberto e bloqueado por outro aplicativo."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "Não foi possível carregar o plugin SQLite \"%1\"."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "Não foi possível encontrar o arquivo do plugin SQLite \"%1\"."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

@@ -33,19 +33,19 @@ msgstr ""
 "Die Datei „%1“ kann nicht gelöscht werden. Prüfen Sie die Zugriffsrechte und "
 "ob die Datei von einer anderen Anwendung bereits geöffnet und gesperrt wird."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "Das SQLite-Modul „%1“ kann nicht geladen werden."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "Die SQLite-Moduldatei „%1“ wurde nicht gefunden."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

@@ -264,12 +264,12 @@ msgstr ""
 "Operátor \"%1\" vyžaduje kompatibilný typ argumentov. Určené argumenty sú "
 "typu %2, %3, %4."
 
-#: expression/KDbVariableExpression.cpp:133
+#: expression/KDbVariableExpression.cpp:134
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous field name"
 msgstr "Nejednoznačné meno poľa"
 
-#: expression/KDbVariableExpression.cpp:135
+#: expression/KDbVariableExpression.cpp:136
 #, qt-format
 msgctxt "KDbVariableExpressionData|Note: translate also <tableName>"
 msgid ""
@@ -279,24 +279,24 @@ msgstr ""
 "Obe tabuľky \"%1\" a \"%2\" majú definované pole \"%3\". Použite "
 "\"<nazovTabulky>.%4\" notáciu na určenie názvu tabuľky."
 
-#: expression/KDbVariableExpression.cpp:145
-#: expression/KDbVariableExpression.cpp:222
+#: expression/KDbVariableExpression.cpp:146
+#: expression/KDbVariableExpression.cpp:223
 msgctxt "KDbVariableExpressionData|"
 msgid "Field not found"
 msgstr "Pole nenájdené"
 
-#: expression/KDbVariableExpression.cpp:147
+#: expression/KDbVariableExpression.cpp:148
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not find table containing field \"%1\"."
 msgstr "Nemôžem nájsť tabuľku obsahujúcu pole \"%1\"."
 
-#: expression/KDbVariableExpression.cpp:172
+#: expression/KDbVariableExpression.cpp:173
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not access the table directly using its name"
 msgstr "Priamy prístup k tabuľke použitím jej mena nie je možný"
 
-#: expression/KDbVariableExpression.cpp:174
+#: expression/KDbVariableExpression.cpp:175
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid ""
@@ -306,66 +306,66 @@ msgstr ""
 "Tabuľka \"%1\" je pokrytá aliasmi. Namiesto \"%2\", \"%2\", môžete použiť "
 "\"%3\"."
 
-#: expression/KDbVariableExpression.cpp:196
+#: expression/KDbVariableExpression.cpp:197
 msgctxt "KDbVariableExpressionData|"
 msgid "Table not found"
 msgstr "Tabuľka nenájdená"
 
-#: expression/KDbVariableExpression.cpp:197
+#: expression/KDbVariableExpression.cpp:198
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Unknown table \"%1\"."
 msgstr "Neznáma tabuľka \"%1\"."
 
-#: expression/KDbVariableExpression.cpp:211
+#: expression/KDbVariableExpression.cpp:212
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.*\" expression"
 msgstr "Nejednoznačné: \"%1\""
 
-#: expression/KDbVariableExpression.cpp:212
+#: expression/KDbVariableExpression.cpp:213
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined."
 msgstr "Viac ako jedna tabuľka alebo alias \"%1\" definovaný."
 
-#: expression/KDbVariableExpression.cpp:224
+#: expression/KDbVariableExpression.cpp:225
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Table \"%1\" has no \"%2\" field."
 msgstr "Tabuľka \"%1\" neobsahuje pole \"%2\"."
 
-#: expression/KDbVariableExpression.cpp:231
+#: expression/KDbVariableExpression.cpp:232
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.%2\" expression"
 msgstr "Nejednoznačný výraz \"%1.%2\""
 
-#: expression/KDbVariableExpression.cpp:233
+#: expression/KDbVariableExpression.cpp:234
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined containing \"%2\" field."
 msgstr ""
 "Viac ako jedna tabuľka alebo alias \"%1\" obsahujúci pole \"%2\" definovaný."
 
-#: KDb.cpp:179
+#: KDb.cpp:180
 msgctxt "ConnectionTestDialog|Dialog's title: testing database connection"
 msgid "Test Connection"
 msgstr "Testovať pripojenie"
 
-#: KDb.cpp:180
+#: KDb.cpp:181
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Testing connection to \"%1\" database server..."
 msgstr "Testuje sa pripojenie k databázovému serveru \"%1\"..."
 
-#: KDb.cpp:227
+#: KDb.cpp:228
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server failed."
 msgstr "Test pripojenia k databázovému serveru \"%1\" zlyhalo."
 
-#: KDb.cpp:238
+#: KDb.cpp:239
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid ""
@@ -374,55 +374,55 @@ msgid ""
 msgstr ""
 "Test pripojenia k databázovému serveru \"%1\" zlyhal. Server neodpovedá."
 
-#: KDb.cpp:244
+#: KDb.cpp:245
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server established successfully."
 msgstr ""
 "Testovacie pripojenie k databázovému serveru \"%1\" bolo úspešne nadviazané."
 
-#: KDb.cpp:249
+#: KDb.cpp:250
 msgctxt "ConnectionTestDialog|"
 msgid "Test Connection"
 msgstr "Testovať pripojenie"
 
-#: KDb.cpp:528
+#: KDb.cpp:529
 msgctxt "KDb|"
 msgid "Message from server:"
 msgstr "Správa zo servera:"
 
-#: KDb.cpp:531
+#: KDb.cpp:532
 msgctxt "KDb|"
 msgid "SQL statement:"
 msgstr "Príkaz SQL:"
 
-#: KDb.cpp:546
+#: KDb.cpp:547
 msgctxt "KDb|"
 msgid "Server result code:"
 msgstr "Výstupný kód servera:"
 
-#: KDb.cpp:554
+#: KDb.cpp:555
 msgctxt "KDb|"
 msgid "Server result:"
 msgstr "Výsledok servera:"
 
-#: KDb.cpp:1954
+#: KDb.cpp:1959
 msgctxt "KDbField|"
 msgid "Number"
 msgstr "Číslo"
 
-#: KDb.cpp:1957
+#: KDb.cpp:1962
 msgctxt "KDbField|"
 msgid "Image"
 msgstr "Obrázok"
 
-#: KDb.cpp:2193
+#: KDb.cpp:2200
 #, qt-format
 msgctxt "KDb|"
 msgid "Value of \"%1\" field must be an identifier."
 msgstr "Hodnota stĺpca \"%1\" musí byť identifikátor."
 
-#: KDb.cpp:2196
+#: KDb.cpp:2203
 #, qt-format
 msgctxt "KDb|"
 msgid "\"%1\" is not a valid identifier."
@@ -555,18 +555,18 @@ msgctxt "KDbConnection|"
 msgid "Database \"%1\" has been created but could not be opened."
 msgstr "Databáza \"%1\" bola vytvorená ale nedá sa otvoriť."
 
-#: KDbConnection.cpp:819
+#: KDbConnection.cpp:820
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Opening database \"%1\" failed."
 msgstr "Otváranie databázy \"%1\" zlyhalo."
 
-#: KDbConnection.cpp:904
+#: KDbConnection.cpp:905
 msgctxt "KDbConnection|"
 msgid "Could not find any database for temporary connection."
 msgstr "Žiadna databáza pre dočasné pripojenie nenájdená."
 
-#: KDbConnection.cpp:913
+#: KDbConnection.cpp:914
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Error during starting temporary connection using \"%1\" database name."
@@ -574,195 +574,195 @@ msgstr ""
 "Nastala chyba pri nadväzovaní dočasného spojenia s použitím mena databázy "
 "\"%1\"."
 
-#: KDbConnection.cpp:931 KDbConnection.cpp:949
+#: KDbConnection.cpp:932 KDbConnection.cpp:950
 msgctxt "KDbConnection|"
 msgid "Could not delete database. Name is not specified."
 msgstr "Nie je možné vymazať databázu. Názov nie je zadaný."
 
-#: KDbConnection.cpp:955
+#: KDbConnection.cpp:956
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete system database \"%1\"."
 msgstr "Nie je možné odstrániť systémovú databázu \"%1\"."
 
-#: KDbConnection.cpp:1002
+#: KDbConnection.cpp:1003
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object names."
 msgstr "Nie je možné získať zoznam názvov objektu."
 
-#: KDbConnection.cpp:1016
+#: KDbConnection.cpp:1017
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of table names."
 msgstr "Nie je možné získať zoznam názvov tabuliek."
 
-#: KDbConnection.cpp:1024
+#: KDbConnection.cpp:1025
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of physical table names."
 msgstr "Nie je možné získať zoznam názvov fyzických tabuliek."
 
-#: KDbConnection.cpp:1091
+#: KDbConnection.cpp:1092
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object identifiers."
 msgstr "Nie je možné získať zoznam identifikátorov objektu."
 
-#: KDbConnection.cpp:1273
+#: KDbConnection.cpp:1274
 msgctxt "KDbConnection|"
 msgid "SQL statement for execution is invalid or empty."
 msgstr "SQL vyhlásenie na spustenie je neplatné alebo prázdne."
 
-#: KDbConnection.cpp:1296
+#: KDbConnection.cpp:1297
 msgctxt "KDbConnection|"
 msgid "Error while executing SQL statement."
 msgstr "Nastala chyba počas vykonávania SQL príkazu."
 
-#: KDbConnection.cpp:1393
+#: KDbConnection.cpp:1395
 msgctxt "KDbConnection|"
 msgid "Creating table failed."
 msgstr "Vytvorenie tabuľky zlyhalo."
 
-#: KDbConnection.cpp:1406
+#: KDbConnection.cpp:1408
 msgctxt "KDbConnection|"
 msgid "Could not create table without fields."
 msgstr "Nedá sa vytvoriť tabuľka bez polí."
 
-#: KDbConnection.cpp:1416
+#: KDbConnection.cpp:1418
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as table name."
 msgstr "Systémové meno \"%1\" nemôže byť použité ako meno tabuľky."
 
-#: KDbConnection.cpp:1425
+#: KDbConnection.cpp:1427
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as one of fields in \"%2\" table."
 msgstr "Systémové meno \"%1\" nemôže byť použité ako pole tabuľky \"%2\"."
 
-#: KDbConnection.cpp:1441
+#: KDbConnection.cpp:1443
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not create the same table \"%1\" twice."
 msgstr "Nie je možné vytvoriť tú istú tabuľku \"%1\" dvakrát."
 
-#: KDbConnection.cpp:1455
+#: KDbConnection.cpp:1457
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" already exists."
 msgstr "Tabuľka \"%1\" už existuje."
 
-#: KDbConnection.cpp:1524 KDbConnection.cpp:1553 KDbConnection.cpp:1665
+#: KDbConnection.cpp:1526 KDbConnection.cpp:1555 KDbConnection.cpp:1667
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" does not exist."
 msgstr "Tabuľka \"%1\" neexistuje."
 
-#: KDbConnection.cpp:1579
+#: KDbConnection.cpp:1581
 msgctxt "KDbConnection|"
 msgid "Could not delete object's data."
 msgstr "Nie je možné vymazať dáta objektu."
 
-#: KDbConnection.cpp:1607 KDbConnection.cpp:1620
+#: KDbConnection.cpp:1609 KDbConnection.cpp:1622
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete table \"%1\". %2"
 msgstr "Nie je možné vymazať tabuľku \"%1\". %2"
 
-#: KDbConnection.cpp:1608
+#: KDbConnection.cpp:1610
 msgctxt "KDbConnection|"
 msgid "Unexpected name or identifier."
 msgstr "Neočakávané meno alebo identifikátor."
 
-#: KDbConnection.cpp:1680
+#: KDbConnection.cpp:1682
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not alter table \"%1\" using the same table as destination."
 msgstr "Nie je možné zmeniť tabuľku (alter) \"%1\" použitím tej istej tabuľky."
 
-#: KDbConnection.cpp:1706
+#: KDbConnection.cpp:1708
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Unknown table \"%1\"."
 msgstr "Neznáma tabuľka \"%1\"."
 
-#: KDbConnection.cpp:1711
+#: KDbConnection.cpp:1713
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid table name \"%1\"."
 msgstr "Neplatné meno tabuľky \"%1\"."
 
-#: KDbConnection.cpp:1718
+#: KDbConnection.cpp:1720
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" using the same name."
 msgstr "Nepodarilo sa premenovať tabuľku \"%1\" použitím rovnakého názvu."
 
-#: KDbConnection.cpp:1729
+#: KDbConnection.cpp:1731
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" to \"%2\". Table \"%3\" already exists."
 msgstr ""
 "Nie je možné premenovať tabuľku \"%1\" na \"%2\". Tabuľka \"%3\" už existuje."
 
-#: KDbConnection.cpp:1839
+#: KDbConnection.cpp:1841
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Query \"%1\" does not exist."
 msgstr "Otázka (query) \"%1\" neexistuje."
 
-#: KDbConnection.cpp:1946
+#: KDbConnection.cpp:1948
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Transactions are not supported for \"%1\" driver."
 msgstr "Transakcie nie sú podporované pre ovládač \"%1\"."
 
-#: KDbConnection.cpp:1951
+#: KDbConnection.cpp:1953
 msgctxt "KDbConnection|"
 msgid "Begin transaction failed."
 msgstr "Spustenie transakcie zlyhalo."
 
-#: KDbConnection.cpp:1968
+#: KDbConnection.cpp:1970
 msgctxt "KDbConnection|"
 msgid "Transaction already started."
 msgstr "Transakcia je už spustená."
 
-#: KDbConnection.cpp:2010 KDbConnection.cpp:2047
+#: KDbConnection.cpp:2012 KDbConnection.cpp:2049
 msgctxt "KDbConnection|"
 msgid "Transaction not started."
 msgstr "Transakcia nie je spustená."
 
-#: KDbConnection.cpp:2025
+#: KDbConnection.cpp:2027
 msgctxt "KDbConnection|"
 msgid "Error on commit transaction."
 msgstr "Chyba pri potvrdení transakcie."
 
-#: KDbConnection.cpp:2062
+#: KDbConnection.cpp:2064
 msgctxt "KDbConnection|"
 msgid "Error on rollback transaction."
 msgstr "Chyba pri vrátení späť z neúspešnej transakcie."
 
-#: KDbConnection.cpp:2213
+#: KDbConnection.cpp:2215
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid object name \"%1\"."
 msgstr "Neplatné meno objektu \"%1\"."
 
-#: KDbConnection.cpp:2402
+#: KDbConnection.cpp:2404
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Column \"%1\" does not exist in the query."
 msgstr "Stĺpec \"%1\" neexistuje pre zadanú otázku (query)."
 
-#: KDbConnection.cpp:2754 KDbConnection.cpp:2759 KDbConnection.cpp:2764
+#: KDbConnection.cpp:2757 KDbConnection.cpp:2762 KDbConnection.cpp:2767
 msgctxt "KDbConnection|Extended schema for a table: loading error"
 msgid "Error while loading extended table schema."
 msgstr "Chyba počas čítania informácie rozšírenej schémy tabuľky."
 
-#: KDbConnection.cpp:2763
+#: KDbConnection.cpp:2766
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid XML data: %1"
 msgstr "Zlý formát XML dát: %1"
 
-#: KDbConnection.cpp:2784
+#: KDbConnection.cpp:2787
 #, qt-format
 msgctxt "KDbConnection|"
 msgid ""
@@ -772,14 +772,14 @@ msgstr ""
 "Chyba dát XML: \"%1\" riadok %2, stĺpec %3.\n"
 "XML dáta: %4"
 
-#: KDbConnection.cpp:3113
+#: KDbConnection.cpp:3116
 msgctxt "KDbConnection|"
 msgid "Could not update record because there is no master table defined."
 msgstr ""
 "Riadok nie je možné aktualizovať pretože žiadna master tabuľka nie je "
 "definovaná."
 
-#: KDbConnection.cpp:3120
+#: KDbConnection.cpp:3123
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because master table has no primary key defined."
@@ -787,7 +787,7 @@ msgstr ""
 "Riadok nie je možné aktualizovať pretože master tabuľka nemá definovaný "
 "primárny kľúč."
 
-#: KDbConnection.cpp:3151
+#: KDbConnection.cpp:3154
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because it does not contain entire primary key of "
@@ -796,24 +796,24 @@ msgstr ""
 "Riadok nie je možné aktualizovať pretože neobsahuje celý primárny kľúč "
 "master tabuľky."
 
-#: KDbConnection.cpp:3163 KDbConnection.cpp:3407
+#: KDbConnection.cpp:3166 KDbConnection.cpp:3411
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Primary key's field \"%1\" cannot be empty."
 msgstr "Pole primárneho kľúča \"%1\" nesmie byť prázdne."
 
-#: KDbConnection.cpp:3191
+#: KDbConnection.cpp:3194
 msgctxt "KDbConnection|"
 msgid "Record updating on the server failed."
 msgstr "Aktualizácia riadku na serveri zlyhala."
 
-#: KDbConnection.cpp:3213
+#: KDbConnection.cpp:3216
 msgctxt "KDbConnection|"
 msgid "Could not insert record because there is no master table specified."
 msgstr ""
 "Nie je možné vložiť riadok pretože žiadna master tabuľka nie je definovaná."
 
-#: KDbConnection.cpp:3255
+#: KDbConnection.cpp:3258
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because master table has no primary key specified."
@@ -821,7 +821,7 @@ msgstr ""
 "Nie je možné vložiť riadok pretože master tabuľka nemá definovaný primárny "
 "kľúč."
 
-#: KDbConnection.cpp:3264
+#: KDbConnection.cpp:3267
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because it does not contain entire master table's "
@@ -830,19 +830,19 @@ msgstr ""
 "Nie je možné vložiť riadok pretože neobsahuje celý primárny kľúč master "
 "tabuľky."
 
-#: KDbConnection.cpp:3307
+#: KDbConnection.cpp:3310
 msgctxt "KDbConnection|"
 msgid "Record inserting on the server failed."
 msgstr "Vloženie riadku na serveri zlyhalo."
 
-#: KDbConnection.cpp:3371
+#: KDbConnection.cpp:3374
 msgctxt "KDbConnection|"
 msgid "Could not delete record because there is no master table specified."
 msgstr ""
 "Nie je možné odstrániť riadok pretože žiadna master tabuľka nie je "
 "definovaná."
 
-#: KDbConnection.cpp:3380
+#: KDbConnection.cpp:3383
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because there is no primary key for master table "
@@ -851,7 +851,7 @@ msgstr ""
 "Nie je možné odstrániť riadok pretože master tabuľka nemá definovaný "
 "primárny kľúč."
 
-#: KDbConnection.cpp:3397
+#: KDbConnection.cpp:3400
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because it does not contain entire master table's "
@@ -860,12 +860,12 @@ msgstr ""
 "Nie je možné odstrániť riadok pretože neobsahuje celý primárny kľúč master "
 "tabuľky."
 
-#: KDbConnection.cpp:3424 KDbConnection.cpp:3447
+#: KDbConnection.cpp:3428 KDbConnection.cpp:3451
 msgctxt "KDbConnection|"
 msgid "Record deletion on the server failed."
 msgstr "Zmazanie riadku na serveri zlyhalo."
 
-#: KDbConnection.cpp:3543
+#: KDbConnection.cpp:3547
 msgctxt "KDbConnection|"
 msgid "Unknown error."
 msgstr "Neznáma chyba."
@@ -963,27 +963,24 @@ msgctxt "KDbDriver|"
 msgid "KDb driver version"
 msgstr "Verzia ovládača KDb"
 
-#: KDbDriverManager.cpp:87
+#: KDbDriverManager.cpp:86
 msgctxt "DriverManagerInternal|"
 msgid "Could not find any database drivers."
 msgstr "Nie je možné nájsť žiadne ovládače databáz."
 
-#: KDbDriverManager.cpp:168 KDbDriverManager.cpp:213
+#: KDbDriverManager.cpp:181 KDbDriverManager.cpp:227
 #, qt-format
 msgctxt "DriverManagerInternal|"
 msgid "Could not find database driver \"%1\"."
 msgstr "Databázový ovládač \"%1\" nenájdený."
 
-#: KDbDriverManager.cpp:221
-#, qt-format
+#: KDbDriverManager.cpp:236
+#, fuzzy, qt-format
+#| msgctxt "DriverManagerInternal|"
+#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
 msgctxt "DriverManagerInternal|"
-msgid "Could not load database driver's plugin file \"%1\"."
-msgstr "Nemôžem načítať súbor pluginu databázového ovládača \"%1\"."
-
-#: KDbDriverManager.cpp:232
-#, qt-format
-msgctxt "DriverManagerInternal|"
-msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+msgid ""
+"Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr "Nemôžem otvoriť databázový ovládač z \"%1\" zo súboru pluginu \"%2\"."
 
 #: KDbField.cpp:81
@@ -1099,7 +1096,7 @@ msgctxt "KDbProperties|"
 msgid "Could not read database properties."
 msgstr "Nie je možné čítať parametre databázy."
 
-#: KDbQuerySchema_p.cpp:132
+#: KDbQuerySchema_p.cpp:133
 #, qt-format
 msgctxt ""
 "KDbQuerySchema|short for 'expression' word, it will expand to 'expr1', "
@@ -1383,6 +1380,10 @@ msgid ""
 msgstr ""
 "Prosím, opravte dáta v tomto zázname alebo použite funkciu \"Zrušiť zmeny v "
 "zázname\"."
+
+#~ msgctxt "DriverManagerInternal|"
+#~ msgid "Could not load database driver's plugin file \"%1\"."
+#~ msgstr "Nemôžem načítať súbor pluginu databázového ovládača \"%1\"."
 
 #~ msgctxt "KDbFunctionExpression|"
 #~ msgid "Incorrect number of arguments (%1)"

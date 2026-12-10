@@ -34,19 +34,19 @@ msgstr ""
 "\"%1\" silinemedi. Başka bir uygulama tarafından kullanılıyor veya "
 "kilitlenmiş olabilir."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "\"%1\" SQLite eklentisi yüklenemedi."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "\"%1\" SQLite eklenti dosyası bulunamadı."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

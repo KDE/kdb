@@ -268,12 +268,12 @@ msgstr ""
 "Для оператора «%1» требуются параметры совместимых типов. Указанные "
 "параметры относятся к типам %2, %3, %4."
 
-#: expression/KDbVariableExpression.cpp:133
+#: expression/KDbVariableExpression.cpp:134
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous field name"
 msgstr "Неоднозначное имя поля"
 
-#: expression/KDbVariableExpression.cpp:135
+#: expression/KDbVariableExpression.cpp:136
 #, qt-format
 msgctxt "KDbVariableExpressionData|Note: translate also <tableName>"
 msgid ""
@@ -283,24 +283,24 @@ msgstr ""
 "Таблицы «%1» и «%2» обе содержат поле «%3». Для указания имени таблицы "
 "воспользуйтесь записью «<tableName>.%4»."
 
-#: expression/KDbVariableExpression.cpp:145
-#: expression/KDbVariableExpression.cpp:222
+#: expression/KDbVariableExpression.cpp:146
+#: expression/KDbVariableExpression.cpp:223
 msgctxt "KDbVariableExpressionData|"
 msgid "Field not found"
 msgstr "Поле не найдено"
 
-#: expression/KDbVariableExpression.cpp:147
+#: expression/KDbVariableExpression.cpp:148
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not find table containing field \"%1\"."
 msgstr "Не удалось таблицу, содержащую поле «%1»."
 
-#: expression/KDbVariableExpression.cpp:172
+#: expression/KDbVariableExpression.cpp:173
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not access the table directly using its name"
 msgstr "Не удалось получить доступ к таблице напрямую, используя её имя"
 
-#: expression/KDbVariableExpression.cpp:174
+#: expression/KDbVariableExpression.cpp:175
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid ""
@@ -310,66 +310,66 @@ msgstr ""
 "Для таблицы с именем «%1» возможно использовать псевдонимы. Вместо «%2» "
 "можно использовать «%3»."
 
-#: expression/KDbVariableExpression.cpp:196
+#: expression/KDbVariableExpression.cpp:197
 msgctxt "KDbVariableExpressionData|"
 msgid "Table not found"
 msgstr "Таблица не найдена"
 
-#: expression/KDbVariableExpression.cpp:197
+#: expression/KDbVariableExpression.cpp:198
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Unknown table \"%1\"."
 msgstr "Неизвестная таблица «%1»."
 
-#: expression/KDbVariableExpression.cpp:211
+#: expression/KDbVariableExpression.cpp:212
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.*\" expression"
 msgstr "Неоднозначное выражение «%1.*»"
 
-#: expression/KDbVariableExpression.cpp:212
+#: expression/KDbVariableExpression.cpp:213
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined."
 msgstr "Задано больше одной таблицы или псевдонима «%1»."
 
-#: expression/KDbVariableExpression.cpp:224
+#: expression/KDbVariableExpression.cpp:225
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Table \"%1\" has no \"%2\" field."
 msgstr "В таблице «%1» нет поля «%2»."
 
-#: expression/KDbVariableExpression.cpp:231
+#: expression/KDbVariableExpression.cpp:232
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.%2\" expression"
 msgstr "Неоднозначное выражение «%1.%2»"
 
-#: expression/KDbVariableExpression.cpp:233
+#: expression/KDbVariableExpression.cpp:234
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined containing \"%2\" field."
 msgstr "Задано больше одной таблицы или псевдонима «%1», содержащих поле «%2»."
 
-#: KDb.cpp:179
+#: KDb.cpp:180
 msgctxt "ConnectionTestDialog|Dialog's title: testing database connection"
 msgid "Test Connection"
 msgstr "Тестовое соединение"
 
-#: KDb.cpp:180
+#: KDb.cpp:181
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Testing connection to \"%1\" database server..."
 msgstr "Тестовое соединение с сервером базы данных «%1»…"
 
-#: KDb.cpp:227
+#: KDb.cpp:228
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server failed."
 msgstr ""
 "Не удалось установить тестовое соединение с сервером базы данных «%1». "
 
-#: KDb.cpp:238
+#: KDb.cpp:239
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid ""
@@ -379,54 +379,54 @@ msgstr ""
 "Не удалось установить тестовое соединение с сервером базы данных «%1». "
 "Сервер не отвечает."
 
-#: KDb.cpp:244
+#: KDb.cpp:245
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server established successfully."
 msgstr "Тестовое соединение с сервером базы данных «%1» успешно установлено."
 
-#: KDb.cpp:249
+#: KDb.cpp:250
 msgctxt "ConnectionTestDialog|"
 msgid "Test Connection"
 msgstr "Тестовое соединение"
 
-#: KDb.cpp:528
+#: KDb.cpp:529
 msgctxt "KDb|"
 msgid "Message from server:"
 msgstr "Сообщение от сервера:"
 
-#: KDb.cpp:531
+#: KDb.cpp:532
 msgctxt "KDb|"
 msgid "SQL statement:"
 msgstr "SQL-выражение:"
 
-#: KDb.cpp:546
+#: KDb.cpp:547
 msgctxt "KDb|"
 msgid "Server result code:"
 msgstr "Код ответа сервера:"
 
-#: KDb.cpp:554
+#: KDb.cpp:555
 msgctxt "KDb|"
 msgid "Server result:"
 msgstr "Ответ сервера:"
 
-#: KDb.cpp:1954
+#: KDb.cpp:1959
 msgctxt "KDbField|"
 msgid "Number"
 msgstr "Число"
 
-#: KDb.cpp:1957
+#: KDb.cpp:1962
 msgctxt "KDbField|"
 msgid "Image"
 msgstr "Изображение"
 
-#: KDb.cpp:2193
+#: KDb.cpp:2200
 #, qt-format
 msgctxt "KDb|"
 msgid "Value of \"%1\" field must be an identifier."
 msgstr "Значением поля «%1» должен быть идентификатор."
 
-#: KDb.cpp:2196
+#: KDb.cpp:2203
 #, qt-format
 msgctxt "KDb|"
 msgid "\"%1\" is not a valid identifier."
@@ -560,18 +560,18 @@ msgctxt "KDbConnection|"
 msgid "Database \"%1\" has been created but could not be opened."
 msgstr "База данных «%1» создана, но её не удалось открыть."
 
-#: KDbConnection.cpp:819
+#: KDbConnection.cpp:820
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Opening database \"%1\" failed."
 msgstr "Не удалось открыть базу данных «%1»."
 
-#: KDbConnection.cpp:904
+#: KDbConnection.cpp:905
 msgctxt "KDbConnection|"
 msgid "Could not find any database for temporary connection."
 msgstr "Не удалось найти базу данных для временного соединения."
 
-#: KDbConnection.cpp:913
+#: KDbConnection.cpp:914
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Error during starting temporary connection using \"%1\" database name."
@@ -579,64 +579,64 @@ msgstr ""
 "Ошибка при запуске временного соединения с использованием имени базы данных "
 "«%1»."
 
-#: KDbConnection.cpp:931 KDbConnection.cpp:949
+#: KDbConnection.cpp:932 KDbConnection.cpp:950
 msgctxt "KDbConnection|"
 msgid "Could not delete database. Name is not specified."
 msgstr "Не удалось удалить базу данных. Не указано имя."
 
-#: KDbConnection.cpp:955
+#: KDbConnection.cpp:956
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete system database \"%1\"."
 msgstr "Не удалось удалить системную базу данных «%1»."
 
-#: KDbConnection.cpp:1002
+#: KDbConnection.cpp:1003
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object names."
 msgstr "Не удалось получить список имён объектов."
 
-#: KDbConnection.cpp:1016
+#: KDbConnection.cpp:1017
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of table names."
 msgstr "Не удалось получить список имён таблиц."
 
-#: KDbConnection.cpp:1024
+#: KDbConnection.cpp:1025
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of physical table names."
 msgstr "Не удалось получить список имён физических таблиц."
 
-#: KDbConnection.cpp:1091
+#: KDbConnection.cpp:1092
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object identifiers."
 msgstr "Не удалось получить список идентификаторов объектов."
 
-#: KDbConnection.cpp:1273
+#: KDbConnection.cpp:1274
 msgctxt "KDbConnection|"
 msgid "SQL statement for execution is invalid or empty."
 msgstr "SQL-выражение для выполнения является недопустимым или пустым."
 
-#: KDbConnection.cpp:1296
+#: KDbConnection.cpp:1297
 msgctxt "KDbConnection|"
 msgid "Error while executing SQL statement."
 msgstr "Ошибка при выполнении SQL-выражения."
 
-#: KDbConnection.cpp:1393
+#: KDbConnection.cpp:1395
 msgctxt "KDbConnection|"
 msgid "Creating table failed."
 msgstr "Не удалось создать таблицу."
 
-#: KDbConnection.cpp:1406
+#: KDbConnection.cpp:1408
 msgctxt "KDbConnection|"
 msgid "Could not create table without fields."
 msgstr "Не удалось создать таблицу без полей."
 
-#: KDbConnection.cpp:1416
+#: KDbConnection.cpp:1418
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as table name."
 msgstr "Системное имя «%1» нельзя использовать в качестве имени таблицы."
 
-#: KDbConnection.cpp:1425
+#: KDbConnection.cpp:1427
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as one of fields in \"%2\" table."
@@ -644,41 +644,41 @@ msgstr ""
 "Системное имя «%1» нельзя использовать в качестве имени одного из полей в "
 "таблице «%2»."
 
-#: KDbConnection.cpp:1441
+#: KDbConnection.cpp:1443
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not create the same table \"%1\" twice."
 msgstr "Невозможно дважды создать ту же таблицу «%1»."
 
-#: KDbConnection.cpp:1455
+#: KDbConnection.cpp:1457
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" already exists."
 msgstr "Таблица «%1» уже существует."
 
-#: KDbConnection.cpp:1524 KDbConnection.cpp:1553 KDbConnection.cpp:1665
+#: KDbConnection.cpp:1526 KDbConnection.cpp:1555 KDbConnection.cpp:1667
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" does not exist."
 msgstr "Таблица «%1» не существует."
 
-#: KDbConnection.cpp:1579
+#: KDbConnection.cpp:1581
 msgctxt "KDbConnection|"
 msgid "Could not delete object's data."
 msgstr "Не удалось удалить данные объекта."
 
-#: KDbConnection.cpp:1607 KDbConnection.cpp:1620
+#: KDbConnection.cpp:1609 KDbConnection.cpp:1622
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete table \"%1\". %2"
 msgstr "Не удалось удалить таблицу «%1». %2"
 
-#: KDbConnection.cpp:1608
+#: KDbConnection.cpp:1610
 msgctxt "KDbConnection|"
 msgid "Unexpected name or identifier."
 msgstr "Неожиданное имя или идентификатор."
 
-#: KDbConnection.cpp:1680
+#: KDbConnection.cpp:1682
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not alter table \"%1\" using the same table as destination."
@@ -686,92 +686,92 @@ msgstr ""
 "Не удалось изменить таблицу «%1», используя ту же самую таблицу как место "
 "назначения."
 
-#: KDbConnection.cpp:1706
+#: KDbConnection.cpp:1708
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Unknown table \"%1\"."
 msgstr "Неизвестная таблица «%1»."
 
-#: KDbConnection.cpp:1711
+#: KDbConnection.cpp:1713
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid table name \"%1\"."
 msgstr "Недопустимое имя таблицы «%1»."
 
-#: KDbConnection.cpp:1718
+#: KDbConnection.cpp:1720
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" using the same name."
 msgstr "Не удалось переименовать таблицу «%1», используя то же самое имя."
 
-#: KDbConnection.cpp:1729
+#: KDbConnection.cpp:1731
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" to \"%2\". Table \"%3\" already exists."
 msgstr ""
 "Не удалось переименовать таблицу «%1» в «%2». Таблица «%3» уже существует."
 
-#: KDbConnection.cpp:1839
+#: KDbConnection.cpp:1841
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Query \"%1\" does not exist."
 msgstr "Запрос «%1» не существует."
 
-#: KDbConnection.cpp:1946
+#: KDbConnection.cpp:1948
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Transactions are not supported for \"%1\" driver."
 msgstr "Для драйвера «%1» не предусмотрена поддержка транзакций."
 
-#: KDbConnection.cpp:1951
+#: KDbConnection.cpp:1953
 msgctxt "KDbConnection|"
 msgid "Begin transaction failed."
 msgstr "Не удалось начать транзакцию."
 
-#: KDbConnection.cpp:1968
+#: KDbConnection.cpp:1970
 msgctxt "KDbConnection|"
 msgid "Transaction already started."
 msgstr "Транзакция уже начата."
 
-#: KDbConnection.cpp:2010 KDbConnection.cpp:2047
+#: KDbConnection.cpp:2012 KDbConnection.cpp:2049
 msgctxt "KDbConnection|"
 msgid "Transaction not started."
 msgstr "Транзакция не начата."
 
-#: KDbConnection.cpp:2025
+#: KDbConnection.cpp:2027
 msgctxt "KDbConnection|"
 msgid "Error on commit transaction."
 msgstr "Ошибка при фиксации транзакции."
 
-#: KDbConnection.cpp:2062
+#: KDbConnection.cpp:2064
 msgctxt "KDbConnection|"
 msgid "Error on rollback transaction."
 msgstr "Ошибка при откате транзакции."
 
-#: KDbConnection.cpp:2213
+#: KDbConnection.cpp:2215
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid object name \"%1\"."
 msgstr "Недопустимое имя объекта «%1»."
 
-#: KDbConnection.cpp:2402
+#: KDbConnection.cpp:2404
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Column \"%1\" does not exist in the query."
 msgstr "В запросе нет столбца «%1»."
 
-#: KDbConnection.cpp:2754 KDbConnection.cpp:2759 KDbConnection.cpp:2764
+#: KDbConnection.cpp:2757 KDbConnection.cpp:2762 KDbConnection.cpp:2767
 msgctxt "KDbConnection|Extended schema for a table: loading error"
 msgid "Error while loading extended table schema."
 msgstr "Ошибка при загрузке расширенной схемы таблицы."
 
-#: KDbConnection.cpp:2763
+#: KDbConnection.cpp:2766
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid XML data: %1"
 msgstr "Недопустимые данные XML: %1"
 
-#: KDbConnection.cpp:2784
+#: KDbConnection.cpp:2787
 #, qt-format
 msgctxt "KDbConnection|"
 msgid ""
@@ -781,12 +781,12 @@ msgstr ""
 "Ошибка в данных XML: «%1» в строке %2, столбец %3.\n"
 "Данные XML: %4"
 
-#: KDbConnection.cpp:3113
+#: KDbConnection.cpp:3116
 msgctxt "KDbConnection|"
 msgid "Could not update record because there is no master table defined."
 msgstr "Не удалось обновить запись, так как не задана главная таблица."
 
-#: KDbConnection.cpp:3120
+#: KDbConnection.cpp:3123
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because master table has no primary key defined."
@@ -794,7 +794,7 @@ msgstr ""
 "Не удалось обновить запись, так как в главной таблице не задан первичный "
 "ключ."
 
-#: KDbConnection.cpp:3151
+#: KDbConnection.cpp:3154
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because it does not contain entire primary key of "
@@ -803,23 +803,23 @@ msgstr ""
 "Не удалось обновить запись, так как она не содержит весь первичный ключ "
 "главной таблицы."
 
-#: KDbConnection.cpp:3163 KDbConnection.cpp:3407
+#: KDbConnection.cpp:3166 KDbConnection.cpp:3411
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Primary key's field \"%1\" cannot be empty."
 msgstr "Поле первичного ключа «%1» не может быть пустым."
 
-#: KDbConnection.cpp:3191
+#: KDbConnection.cpp:3194
 msgctxt "KDbConnection|"
 msgid "Record updating on the server failed."
 msgstr "Не удалось обновить запись на сервере."
 
-#: KDbConnection.cpp:3213
+#: KDbConnection.cpp:3216
 msgctxt "KDbConnection|"
 msgid "Could not insert record because there is no master table specified."
 msgstr "Не удалось вставить запись, так как не задана главная таблица."
 
-#: KDbConnection.cpp:3255
+#: KDbConnection.cpp:3258
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because master table has no primary key specified."
@@ -827,7 +827,7 @@ msgstr ""
 "Не удалось вставить запись, так как в главной таблице не указан первичный "
 "ключ."
 
-#: KDbConnection.cpp:3264
+#: KDbConnection.cpp:3267
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because it does not contain entire master table's "
@@ -836,17 +836,17 @@ msgstr ""
 "Не удалось вставить запись, так как она не содержит весь первичный ключ "
 "главной таблицы."
 
-#: KDbConnection.cpp:3307
+#: KDbConnection.cpp:3310
 msgctxt "KDbConnection|"
 msgid "Record inserting on the server failed."
 msgstr "Не удалось вставить запись на сервере."
 
-#: KDbConnection.cpp:3371
+#: KDbConnection.cpp:3374
 msgctxt "KDbConnection|"
 msgid "Could not delete record because there is no master table specified."
 msgstr "Не удалось удалить запись, так как не задана главная таблица."
 
-#: KDbConnection.cpp:3380
+#: KDbConnection.cpp:3383
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because there is no primary key for master table "
@@ -854,7 +854,7 @@ msgid ""
 msgstr ""
 "Не удалось удалить запись, так как не задан первичный ключ главной таблицы."
 
-#: KDbConnection.cpp:3397
+#: KDbConnection.cpp:3400
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because it does not contain entire master table's "
@@ -863,12 +863,12 @@ msgstr ""
 "Не удалось удалить запись, так как она не содержит весь первичный ключ "
 "главной таблицы."
 
-#: KDbConnection.cpp:3424 KDbConnection.cpp:3447
+#: KDbConnection.cpp:3428 KDbConnection.cpp:3451
 msgctxt "KDbConnection|"
 msgid "Record deletion on the server failed."
 msgstr "Не удалось удалить запись на сервере."
 
-#: KDbConnection.cpp:3543
+#: KDbConnection.cpp:3547
 msgctxt "KDbConnection|"
 msgid "Unknown error."
 msgstr "Неизвестная ошибка."
@@ -966,27 +966,24 @@ msgctxt "KDbDriver|"
 msgid "KDb driver version"
 msgstr "Версия драйвера KDb"
 
-#: KDbDriverManager.cpp:87
+#: KDbDriverManager.cpp:86
 msgctxt "DriverManagerInternal|"
 msgid "Could not find any database drivers."
 msgstr "Не удалось найти ни одного драйвера базы данных."
 
-#: KDbDriverManager.cpp:168 KDbDriverManager.cpp:213
+#: KDbDriverManager.cpp:181 KDbDriverManager.cpp:227
 #, qt-format
 msgctxt "DriverManagerInternal|"
 msgid "Could not find database driver \"%1\"."
 msgstr "Не удалось найти драйвер базы данных «%1»."
 
-#: KDbDriverManager.cpp:221
-#, qt-format
+#: KDbDriverManager.cpp:236
+#, fuzzy, qt-format
+#| msgctxt "DriverManagerInternal|"
+#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
 msgctxt "DriverManagerInternal|"
-msgid "Could not load database driver's plugin file \"%1\"."
-msgstr "Не удалось загрузить файл модуля драйвера базы данных «%1»."
-
-#: KDbDriverManager.cpp:232
-#, qt-format
-msgctxt "DriverManagerInternal|"
-msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+msgid ""
+"Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr "Не удалось открыть драйвер базы данных «%1» из файла модуля «%2»."
 
 #: KDbField.cpp:81
@@ -1102,7 +1099,7 @@ msgctxt "KDbProperties|"
 msgid "Could not read database properties."
 msgstr "Не удалось выполнить чтение свойств базы данных."
 
-#: KDbQuerySchema_p.cpp:132
+#: KDbQuerySchema_p.cpp:133
 #, qt-format
 msgctxt ""
 "KDbQuerySchema|short for 'expression' word, it will expand to 'expr1', "
@@ -1388,6 +1385,10 @@ msgid ""
 msgstr ""
 "Исправьте данные в этой записи или воспользуйтесь функцией «Отменить "
 "изменение записи»."
+
+#~ msgctxt "DriverManagerInternal|"
+#~ msgid "Could not load database driver's plugin file \"%1\"."
+#~ msgstr "Не удалось загрузить файл модуля драйвера базы данных «%1»."
 
 #, fuzzy
 #~ msgctxt "KDbParser|"

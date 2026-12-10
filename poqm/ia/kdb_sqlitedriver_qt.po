@@ -34,19 +34,19 @@ msgstr ""
 "Non poteva deler file \"%1\". Verifica le permissiones def file e illo es ja "
 "aperite e blocate per un altere application."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "Non poteva cargar plugin \"%1\" de SQLite."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "Non poteva trovarfile \"%1\" de plugin de SQLite ."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

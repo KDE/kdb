@@ -270,12 +270,12 @@ msgstr ""
 "\"%1\" eragileak argumentu mota bateragarriak behar ditu. Zehaztutako "
 "argumentuak %2, %3 eta %4 motakoak dira."
 
-#: expression/KDbVariableExpression.cpp:133
+#: expression/KDbVariableExpression.cpp:134
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous field name"
 msgstr "Eremu-izen anbiguoa"
 
-#: expression/KDbVariableExpression.cpp:135
+#: expression/KDbVariableExpression.cpp:136
 #, qt-format
 msgctxt "KDbVariableExpressionData|Note: translate also <tableName>"
 msgid ""
@@ -285,24 +285,24 @@ msgstr ""
 "Biek, \"%1\" eta \"%2\" taulek definitu dute \"%3\" eremua. Erabili "
 "\"<taulaIzena>.%4\" notazioa taula izena zehazteko."
 
-#: expression/KDbVariableExpression.cpp:145
-#: expression/KDbVariableExpression.cpp:222
+#: expression/KDbVariableExpression.cpp:146
+#: expression/KDbVariableExpression.cpp:223
 msgctxt "KDbVariableExpressionData|"
 msgid "Field not found"
 msgstr "Eremua ez da aurkitu"
 
-#: expression/KDbVariableExpression.cpp:147
+#: expression/KDbVariableExpression.cpp:148
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not find table containing field \"%1\"."
 msgstr "Ezin izan da aurkitu \"%1\" eremua duen taula."
 
-#: expression/KDbVariableExpression.cpp:172
+#: expression/KDbVariableExpression.cpp:173
 msgctxt "KDbVariableExpressionData|"
 msgid "Could not access the table directly using its name"
 msgstr "Ezin izan da taula zuzenean atzitu bere izena erabiliz"
 
-#: expression/KDbVariableExpression.cpp:174
+#: expression/KDbVariableExpression.cpp:175
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid ""
@@ -312,65 +312,65 @@ msgstr ""
 "\"%1\" taula izenak ezizenak ditu. \"%2\" erabili ordez, \"%3\" erabili "
 "daiteke."
 
-#: expression/KDbVariableExpression.cpp:196
+#: expression/KDbVariableExpression.cpp:197
 msgctxt "KDbVariableExpressionData|"
 msgid "Table not found"
 msgstr "Taula ez da aurkitu"
 
-#: expression/KDbVariableExpression.cpp:197
+#: expression/KDbVariableExpression.cpp:198
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Unknown table \"%1\"."
 msgstr "Taula ezezaguna \"%1\"."
 
-#: expression/KDbVariableExpression.cpp:211
+#: expression/KDbVariableExpression.cpp:212
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.*\" expression"
 msgstr "\"%1.*\" adierazpen anbiguoa"
 
-#: expression/KDbVariableExpression.cpp:212
+#: expression/KDbVariableExpression.cpp:213
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined."
 msgstr "\"%1\" taula edo ezizen bat baino gehiago definitu da."
 
-#: expression/KDbVariableExpression.cpp:224
+#: expression/KDbVariableExpression.cpp:225
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Table \"%1\" has no \"%2\" field."
 msgstr "\"%1\" taulak ez du \"%2\" eremurik."
 
-#: expression/KDbVariableExpression.cpp:231
+#: expression/KDbVariableExpression.cpp:232
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "Ambiguous \"%1.%2\" expression"
 msgstr "\"%1.%2\" adierazpen anbiguoa"
 
-#: expression/KDbVariableExpression.cpp:233
+#: expression/KDbVariableExpression.cpp:234
 #, qt-format
 msgctxt "KDbVariableExpressionData|"
 msgid "More than one \"%1\" table or alias defined containing \"%2\" field."
 msgstr "\"%2\" eremua duen \"%1\" taula edo ezizen bat baino gehiago dago."
 
-#: KDb.cpp:179
+#: KDb.cpp:180
 msgctxt "ConnectionTestDialog|Dialog's title: testing database connection"
 msgid "Test Connection"
 msgstr "Probako konexioa"
 
-#: KDb.cpp:180
+#: KDb.cpp:181
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Testing connection to \"%1\" database server..."
 msgstr "\"%1\" datu-base zerbitzarira konexioa probatzen..."
 
-#: KDb.cpp:227
+#: KDb.cpp:228
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server failed."
 msgstr "\"%1\" datu-base zerbitzarira probako konexioak huts egin du."
 
-#: KDb.cpp:238
+#: KDb.cpp:239
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid ""
@@ -380,54 +380,54 @@ msgstr ""
 "\"%1\" datu-base zerbitzarira probako konexioak huts egin du. Zerbitzariak "
 "ez du erantzuten."
 
-#: KDb.cpp:244
+#: KDb.cpp:245
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Test connection to \"%1\" database server established successfully."
 msgstr "\"%1\" datu-base zerbitzarira probako konexioa ondo ezarri da."
 
-#: KDb.cpp:249
+#: KDb.cpp:250
 msgctxt "ConnectionTestDialog|"
 msgid "Test Connection"
 msgstr "Probako konexioa"
 
-#: KDb.cpp:528
+#: KDb.cpp:529
 msgctxt "KDb|"
 msgid "Message from server:"
 msgstr "Zerbitzariko mezua:"
 
-#: KDb.cpp:531
+#: KDb.cpp:532
 msgctxt "KDb|"
 msgid "SQL statement:"
 msgstr "SQL adierazpena:"
 
-#: KDb.cpp:546
+#: KDb.cpp:547
 msgctxt "KDb|"
 msgid "Server result code:"
 msgstr "Zerbitzariko emaitza kodea:"
 
-#: KDb.cpp:554
+#: KDb.cpp:555
 msgctxt "KDb|"
 msgid "Server result:"
 msgstr "Zerbitzariko emaitza:"
 
-#: KDb.cpp:1954
+#: KDb.cpp:1959
 msgctxt "KDbField|"
 msgid "Number"
 msgstr "Zenbakia"
 
-#: KDb.cpp:1957
+#: KDb.cpp:1962
 msgctxt "KDbField|"
 msgid "Image"
 msgstr "Irudia"
 
-#: KDb.cpp:2193
+#: KDb.cpp:2200
 #, qt-format
 msgctxt "KDb|"
 msgid "Value of \"%1\" field must be an identifier."
 msgstr "\"%1\" eremuko balioa identifikatzaile bat izan behar da."
 
-#: KDb.cpp:2196
+#: KDb.cpp:2203
 #, qt-format
 msgctxt "KDb|"
 msgid "\"%1\" is not a valid identifier."
@@ -561,147 +561,147 @@ msgctxt "KDbConnection|"
 msgid "Database \"%1\" has been created but could not be opened."
 msgstr "\"%1\" datu-basea sortu da baino ezin da ireki."
 
-#: KDbConnection.cpp:819
+#: KDbConnection.cpp:820
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Opening database \"%1\" failed."
 msgstr "\"%1\" datu-basea irekitzea huts egin du."
 
-#: KDbConnection.cpp:904
+#: KDbConnection.cpp:905
 msgctxt "KDbConnection|"
 msgid "Could not find any database for temporary connection."
 msgstr "Ezin da datu-base bat ere aurkitu aldi baterako konexio baterako."
 
-#: KDbConnection.cpp:913
+#: KDbConnection.cpp:914
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Error during starting temporary connection using \"%1\" database name."
 msgstr ""
 "Errorea \"%1\" datu-base izena erabiliz aldi baterako konexioa abiatzean."
 
-#: KDbConnection.cpp:931 KDbConnection.cpp:949
+#: KDbConnection.cpp:932 KDbConnection.cpp:950
 msgctxt "KDbConnection|"
 msgid "Could not delete database. Name is not specified."
 msgstr "Ezin izan da datu-basea ezabatu. Izena ez da zehaztu."
 
-#: KDbConnection.cpp:955
+#: KDbConnection.cpp:956
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete system database \"%1\"."
 msgstr "Ezin izan da ezabatu \"%1\" sistemako datu-basea."
 
-#: KDbConnection.cpp:1002
+#: KDbConnection.cpp:1003
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object names."
 msgstr "Ezin izan da berreskuratu objektu izenen zerrenda."
 
-#: KDbConnection.cpp:1016
+#: KDbConnection.cpp:1017
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of table names."
 msgstr "Ezin izan da berreskuratu taula izenen zerrenda."
 
-#: KDbConnection.cpp:1024
+#: KDbConnection.cpp:1025
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of physical table names."
 msgstr "Ezin izan da berreskuratu taula fisikoen izenen zerrenda."
 
-#: KDbConnection.cpp:1091
+#: KDbConnection.cpp:1092
 msgctxt "KDbConnection|"
 msgid "Could not retrieve list of object identifiers."
 msgstr "Ezin izan da eskuratu objektu-identifikatzaileen zerrenda."
 
-#: KDbConnection.cpp:1273
+#: KDbConnection.cpp:1274
 msgctxt "KDbConnection|"
 msgid "SQL statement for execution is invalid or empty."
 msgstr "Exekutatu beharreko SQL adierazpena baliogabea da edo hutsik dago."
 
-#: KDbConnection.cpp:1296
+#: KDbConnection.cpp:1297
 msgctxt "KDbConnection|"
 msgid "Error while executing SQL statement."
 msgstr "Errorea SQL adierazpena exekutatzean."
 
-#: KDbConnection.cpp:1393
+#: KDbConnection.cpp:1395
 msgctxt "KDbConnection|"
 msgid "Creating table failed."
 msgstr "Taula sortzea huts egin du."
 
-#: KDbConnection.cpp:1406
+#: KDbConnection.cpp:1408
 msgctxt "KDbConnection|"
 msgid "Could not create table without fields."
 msgstr "Ezin da taula sortu eremurik gabe."
 
-#: KDbConnection.cpp:1416
+#: KDbConnection.cpp:1418
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as table name."
 msgstr "\"%1\" sistemako izena ezin da erabili taula-izan gisa."
 
-#: KDbConnection.cpp:1425
+#: KDbConnection.cpp:1427
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "System name \"%1\" cannot be used as one of fields in \"%2\" table."
 msgstr ""
 "Sistemako \"%1\" izena ezin da erabili \"%2\" taulako eremuetako baterako."
 
-#: KDbConnection.cpp:1441
+#: KDbConnection.cpp:1443
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not create the same table \"%1\" twice."
 msgstr "Ezin da sortu \"%1\" taula bera bitan."
 
-#: KDbConnection.cpp:1455
+#: KDbConnection.cpp:1457
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" already exists."
 msgstr "\"%1\" taula jada existitzen da."
 
-#: KDbConnection.cpp:1524 KDbConnection.cpp:1553 KDbConnection.cpp:1665
+#: KDbConnection.cpp:1526 KDbConnection.cpp:1555 KDbConnection.cpp:1667
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Table \"%1\" does not exist."
 msgstr "\"%1\" taula ez da existitzen."
 
-#: KDbConnection.cpp:1579
+#: KDbConnection.cpp:1581
 msgctxt "KDbConnection|"
 msgid "Could not delete object's data."
 msgstr "Ezin izan dira ezabatu objektuen datuak."
 
-#: KDbConnection.cpp:1607 KDbConnection.cpp:1620
+#: KDbConnection.cpp:1609 KDbConnection.cpp:1622
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not delete table \"%1\". %2"
 msgstr "Ezin izan da ezabatu \"%1\" taula. %2"
 
-#: KDbConnection.cpp:1608
+#: KDbConnection.cpp:1610
 msgctxt "KDbConnection|"
 msgid "Unexpected name or identifier."
 msgstr "Ustekabeko izena edo identifikatzailea."
 
-#: KDbConnection.cpp:1680
+#: KDbConnection.cpp:1682
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not alter table \"%1\" using the same table as destination."
 msgstr "Ezin izan da \"%1\" taula aldatu taula bera jomuga gisa erabiliz."
 
-#: KDbConnection.cpp:1706
+#: KDbConnection.cpp:1708
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Unknown table \"%1\"."
 msgstr "\"%1\" taula ezezaguna."
 
-#: KDbConnection.cpp:1711
+#: KDbConnection.cpp:1713
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid table name \"%1\"."
 msgstr "\"%1\" taula izen baliogabea."
 
-#: KDbConnection.cpp:1718
+#: KDbConnection.cpp:1720
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" using the same name."
 msgstr "Ezin izan da \"%1\" taula berrizendatu izen bera erabiliz."
 
-#: KDbConnection.cpp:1729
+#: KDbConnection.cpp:1731
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Could not rename table \"%1\" to \"%2\". Table \"%3\" already exists."
@@ -709,67 +709,67 @@ msgstr ""
 "Ezin izan da \"%1\" taula \"%2\" berrizendatu. \"%3\" taula jada existitzen "
 "da."
 
-#: KDbConnection.cpp:1839
+#: KDbConnection.cpp:1841
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Query \"%1\" does not exist."
 msgstr "\"%1\" itauna ez da existitzen."
 
-#: KDbConnection.cpp:1946
+#: KDbConnection.cpp:1948
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Transactions are not supported for \"%1\" driver."
 msgstr "Transakzioak ez ditu \"%1\" gidariak onartzen."
 
-#: KDbConnection.cpp:1951
+#: KDbConnection.cpp:1953
 msgctxt "KDbConnection|"
 msgid "Begin transaction failed."
 msgstr "Transakzioaren hasierak huts egin du."
 
-#: KDbConnection.cpp:1968
+#: KDbConnection.cpp:1970
 msgctxt "KDbConnection|"
 msgid "Transaction already started."
 msgstr "Transakzioa hasi da dagoeneko."
 
-#: KDbConnection.cpp:2010 KDbConnection.cpp:2047
+#: KDbConnection.cpp:2012 KDbConnection.cpp:2049
 msgctxt "KDbConnection|"
 msgid "Transaction not started."
 msgstr "Transakzioa ez da hasi."
 
-#: KDbConnection.cpp:2025
+#: KDbConnection.cpp:2027
 msgctxt "KDbConnection|"
 msgid "Error on commit transaction."
 msgstr "Errorea transakzioa baliozkotzean."
 
-#: KDbConnection.cpp:2062
+#: KDbConnection.cpp:2064
 msgctxt "KDbConnection|"
 msgid "Error on rollback transaction."
 msgstr "Errorea transakzioa atzeraka kentzean."
 
-#: KDbConnection.cpp:2213
+#: KDbConnection.cpp:2215
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid object name \"%1\"."
 msgstr "\"%1\" objektu-izen baliogabea."
 
-#: KDbConnection.cpp:2402
+#: KDbConnection.cpp:2404
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Column \"%1\" does not exist in the query."
 msgstr "\"%1\" zutabea itaunean ez da existitzen."
 
-#: KDbConnection.cpp:2754 KDbConnection.cpp:2759 KDbConnection.cpp:2764
+#: KDbConnection.cpp:2757 KDbConnection.cpp:2762 KDbConnection.cpp:2767
 msgctxt "KDbConnection|Extended schema for a table: loading error"
 msgid "Error while loading extended table schema."
 msgstr "Errorea taula hedatuaren eskema zamatzean."
 
-#: KDbConnection.cpp:2763
+#: KDbConnection.cpp:2766
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Invalid XML data: %1"
 msgstr "XML datu baliogabeak: %1"
 
-#: KDbConnection.cpp:2784
+#: KDbConnection.cpp:2787
 #, qt-format
 msgctxt "KDbConnection|"
 msgid ""
@@ -779,13 +779,13 @@ msgstr ""
 "Errorea XML datuetan: \"%1\" %2 lerroan, %3 zutabea.\n"
 "XML datuak: %4"
 
-#: KDbConnection.cpp:3113
+#: KDbConnection.cpp:3116
 msgctxt "KDbConnection|"
 msgid "Could not update record because there is no master table defined."
 msgstr ""
 "Ezin izan da erregistroa eguneratu taula nagusirik definiturik ez dagoelako."
 
-#: KDbConnection.cpp:3120
+#: KDbConnection.cpp:3123
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because master table has no primary key defined."
@@ -793,7 +793,7 @@ msgstr ""
 "Ezin izan da erregistroa eguneratu taula nagusiak lehen mailako gakorik "
 "definiturik ez daukalako."
 
-#: KDbConnection.cpp:3151
+#: KDbConnection.cpp:3154
 msgctxt "KDbConnection|"
 msgid ""
 "Could not update record because it does not contain entire primary key of "
@@ -802,23 +802,23 @@ msgstr ""
 "Ezin izan da erregistroa eguneratu taula nagusiko lehen mailako gako osorik "
 "ez daukalako."
 
-#: KDbConnection.cpp:3163 KDbConnection.cpp:3407
+#: KDbConnection.cpp:3166 KDbConnection.cpp:3411
 #, qt-format
 msgctxt "KDbConnection|"
 msgid "Primary key's field \"%1\" cannot be empty."
 msgstr "\"%1\" lehen mailako gako eremua ezin da hutsik egon."
 
-#: KDbConnection.cpp:3191
+#: KDbConnection.cpp:3194
 msgctxt "KDbConnection|"
 msgid "Record updating on the server failed."
 msgstr "Zerbitzarian erregistro eguneratzea huts egin du."
 
-#: KDbConnection.cpp:3213
+#: KDbConnection.cpp:3216
 msgctxt "KDbConnection|"
 msgid "Could not insert record because there is no master table specified."
 msgstr "Ezin izan da erregistroa txertatu taula nagusirik zehaztu ez delako."
 
-#: KDbConnection.cpp:3255
+#: KDbConnection.cpp:3258
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because master table has no primary key specified."
@@ -826,7 +826,7 @@ msgstr ""
 "Ezin izan da erregistroa txertatu taula nagusiak lehen mailako gakorik "
 "zehaztuta ez daukalako."
 
-#: KDbConnection.cpp:3264
+#: KDbConnection.cpp:3267
 msgctxt "KDbConnection|"
 msgid ""
 "Could not insert record because it does not contain entire master table's "
@@ -835,17 +835,17 @@ msgstr ""
 "Ezin izan da erregistroa txertatu taula nagusiko lehen mailako gako osorik "
 "ez daukalako."
 
-#: KDbConnection.cpp:3307
+#: KDbConnection.cpp:3310
 msgctxt "KDbConnection|"
 msgid "Record inserting on the server failed."
 msgstr "Zerbitzarian erregistro sartzea huts egin du."
 
-#: KDbConnection.cpp:3371
+#: KDbConnection.cpp:3374
 msgctxt "KDbConnection|"
 msgid "Could not delete record because there is no master table specified."
 msgstr "Ezin izan da erregistroa ezabatu taula nagusirik zehaztu ez delako."
 
-#: KDbConnection.cpp:3380
+#: KDbConnection.cpp:3383
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because there is no primary key for master table "
@@ -854,7 +854,7 @@ msgstr ""
 "Ezin izan da erregistroa ezabatu taula nagusiko lehen mailako gakorik "
 "zehaztu ez delako."
 
-#: KDbConnection.cpp:3397
+#: KDbConnection.cpp:3400
 msgctxt "KDbConnection|"
 msgid ""
 "Could not delete record because it does not contain entire master table's "
@@ -863,12 +863,12 @@ msgstr ""
 "Ezin izan da erregistroa ezabatu taula nagusiko lehen mailako gako osorik ez "
 "daukalako."
 
-#: KDbConnection.cpp:3424 KDbConnection.cpp:3447
+#: KDbConnection.cpp:3428 KDbConnection.cpp:3451
 msgctxt "KDbConnection|"
 msgid "Record deletion on the server failed."
 msgstr "Zerbitzarian erregistro ezabatzea hus egin du."
 
-#: KDbConnection.cpp:3543
+#: KDbConnection.cpp:3547
 msgctxt "KDbConnection|"
 msgid "Unknown error."
 msgstr "Errore ezezaguna."
@@ -966,27 +966,24 @@ msgctxt "KDbDriver|"
 msgid "KDb driver version"
 msgstr "KDb gidari bertsioa"
 
-#: KDbDriverManager.cpp:87
+#: KDbDriverManager.cpp:86
 msgctxt "DriverManagerInternal|"
 msgid "Could not find any database drivers."
 msgstr "Ezin izan da aurkitu datu-base gidaririk."
 
-#: KDbDriverManager.cpp:168 KDbDriverManager.cpp:213
+#: KDbDriverManager.cpp:181 KDbDriverManager.cpp:227
 #, qt-format
 msgctxt "DriverManagerInternal|"
 msgid "Could not find database driver \"%1\"."
 msgstr "Ezin izan da aurkitu datu-baseko \"%1\" gidaria."
 
-#: KDbDriverManager.cpp:221
-#, qt-format
+#: KDbDriverManager.cpp:236
+#, fuzzy, qt-format
+#| msgctxt "DriverManagerInternal|"
+#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
 msgctxt "DriverManagerInternal|"
-msgid "Could not load database driver's plugin file \"%1\"."
-msgstr "Ezin izan da zamatu datu-base gidariaren \"%1\" plugin-fitxategia."
-
-#: KDbDriverManager.cpp:232
-#, qt-format
-msgctxt "DriverManagerInternal|"
-msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+msgid ""
+"Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr ""
 "Ezin izan da ireki \"%1\" datu-base gidaria \"%2\" plugin fitxategitik."
 
@@ -1103,7 +1100,7 @@ msgctxt "KDbProperties|"
 msgid "Could not read database properties."
 msgstr "Ezin izan dira irakurri datu-baseko propietateak."
 
-#: KDbQuerySchema_p.cpp:132
+#: KDbQuerySchema_p.cpp:133
 #, qt-format
 msgctxt ""
 "KDbQuerySchema|short for 'expression' word, it will expand to 'expr1', "
@@ -1391,3 +1388,7 @@ msgid ""
 msgstr ""
 "Zuzendu erregistro honetako datuak edo erabili «Utzi erregistroko aldaketak» "
 "funtzioa."
+
+#~ msgctxt "DriverManagerInternal|"
+#~ msgid "Could not load database driver's plugin file \"%1\"."
+#~ msgstr "Ezin izan da zamatu datu-base gidariaren \"%1\" plugin-fitxategia."

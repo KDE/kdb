@@ -34,19 +34,19 @@ msgstr ""
 "Faili \"%1\" kustutamine nurjus. Kontrolli faili õigusi ja seda, ega see ei "
 "ole juba avatud ja lukustatud mõnes muus rakenduses."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "SQLite'i plugina \"%1\" laadimine nurjus."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "SQLite'i plugina faili \"%1\" ei leitud."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

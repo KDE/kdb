@@ -41,19 +41,19 @@ msgstr ""
 "Не вдалося вилучити файл «%1». Перевірте права доступу до файла. Крім того, "
 "файл могло бути відкрито і заблоковано іншою програмою."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "Не вдалося завантажити додаток SQLite «%1»."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "Не вдалося знайти файл додатка SQLite «%1»."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."

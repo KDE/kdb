@@ -34,19 +34,19 @@ msgid ""
 "already opened and locked by another application."
 msgstr "无法删除文件“%1”。请检查文件的权限，以及它是否被其他程序打开并锁定。"
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "无法加载 SQLite 插件“%1”。"
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "无法找到 SQLite 插件“%1”。"
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."
