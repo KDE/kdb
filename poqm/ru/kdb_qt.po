@@ -3,8 +3,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2022-09-30 12:19+0300\n"
-"Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>\n"
+"PO-Revision-Date: 2026-12-10 07:48+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -978,13 +978,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "Не удалось найти драйвер базы данных «%1»."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
-msgstr "Не удалось открыть драйвер базы данных «%1» из файла модуля «%2»."
+msgstr ""
+"Не удалось открыть драйвер базы данных «%1» из файла модуля «%2». Ошибка: "
+"«%3»"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"

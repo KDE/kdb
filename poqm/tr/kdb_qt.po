@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-12-05 21:17+0300\n"
+"PO-Revision-Date: 2026-12-10 17:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -956,13 +956,12 @@ msgid "Could not find database driver \"%1\"."
 msgstr "“%1” veri tabanı sürücüsü bulunamadı."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
-msgstr "“%2” eklenti dosyasından “%1” veri tabanı sürücüsü açılamadı."
+msgstr ""
+"“%2” eklenti dosyasından “%1” veri tabanı sürücüsü açılamadı. Hata: “%3”"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"

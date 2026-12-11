@@ -4,12 +4,13 @@
 #
 # André Marcelo Alvarenga <alvarenga@kde.org>, 2015, 2016, 2019.
 # Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2018, 2020.
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kbd_qt\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
-"PO-Revision-Date: 2020-05-14 17:34-0300\n"
-"Last-Translator: Luiz Fernando Ranghetti <elchevive@opensuse.org>\n"
+"PO-Revision-Date: 2026-12-10 08:15-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 20.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: expression/KDbBinaryExpression.cpp:64
 msgctxt "KDbBinaryExpressionData|"
@@ -985,15 +986,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "Não foi possível encontrar driver de banco de dados \"%1\"."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr ""
 "Não foi possível abrir o driver do banco de dados \"%1\" do arquivo de "
-"plugin \"%2\"."
+"plugin \"%2\". Erro: \"%3\""
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
