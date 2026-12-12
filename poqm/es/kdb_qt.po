@@ -1,8 +1,13 @@
-# Eloy Cuadra <ecuadra@eloihr.net>, 2015, 2016, 2017, 2018, 2020.
+# Spanish translations for kdb_qt.po package.
+# Copyright (C) 2015-2026 This file is copyright:
+# This file is distributed under the same license as the kdb package.
+#
+# SPDX-FileCopyrightText: 2015-2018, 2020, 2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdb_qt\n"
-"PO-Revision-Date: 2020-05-14 10:17+0200\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"PO-Revision-Date: 2026-12-11 17:10+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -11,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: expression/KDbBinaryExpression.cpp:64
 msgctxt "KDbBinaryExpressionData|"
@@ -351,7 +356,7 @@ msgstr "Probar la conexión"
 #, qt-format
 msgctxt "ConnectionTestDialog|"
 msgid "Testing connection to \"%1\" database server..."
-msgstr "Probando la conexión con el servidor de bases de datos «%1»..."
+msgstr "Probando la conexión con el servidor de bases de datos «%1»…"
 
 #: KDb.cpp:228
 #, qt-format
@@ -981,15 +986,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "No se ha podido encontrar el controlador de bases de datos «%1»."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr ""
 "No se ha podido abrir el controlador de bases de datos «%1» del archivo de "
-"complemento «%2»."
+"complemento «%2». Error: «%3»"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
@@ -1394,49 +1397,3 @@ msgid ""
 msgstr ""
 "Por favor, corrija los datos de este registro o use la función «Cancelar los "
 "cambios del registro»."
-
-#~ msgctxt "DriverManagerInternal|"
-#~ msgid "Could not load database driver's plugin file \"%1\"."
-#~ msgstr ""
-#~ "No se ha podido cargar el archivo de complemento del controlador de bases "
-#~ "de datos «%1»."
-
-#~ msgctxt "KDbFunctionExpression|"
-#~ msgid "Incorrect number of arguments (%1)"
-#~ msgstr "Número incorrecto de argumentos (%1)"
-
-#~ msgctxt "KDbFunctionExpression|"
-#~ msgid "Maximum number of function arguments exceeded."
-#~ msgstr "Se ha sobrepasado el número máximo de argumentos de la función."
-
-#~ msgctxt "KDbExpression|"
-#~ msgid "Table containing \"%1\" field not found."
-#~ msgstr "No se ha encontrado la tabla que contiene el campo «%1»."
-
-#~ msgctxt "KDbConnection|"
-#~ msgid "Table \"%1\" cannot be removed.\n"
-#~ msgstr "No se puede eliminar la tabla «%1».\n"
-
-#~ msgctxt "KDbParser|"
-#~ msgid "Could not add all-tables asterisk \"*\"."
-#~ msgstr "No se ha podido añadir el asterisco «*» para todas las tablas."
-
-#~ msgctxt "KDbParser|"
-#~ msgid "Could not add one-table asterisk \"*\"."
-#~ msgstr "No se ha podido añadir el asterisco «*» para una tabla."
-
-#~ msgctxt "KDbParser|"
-#~ msgid "Could not define sorting - no column at position %1"
-#~ msgstr ""
-#~ "No se ha podido definir el orden: no existe una columna en la posición %1"
-
-#~ msgctxt "KDbConnection|"
-#~ msgid "Database name required to create connection."
-#~ msgstr "Se necesita un nombre de base de datos para crear la conexión."
-
-#, fuzzy
-#~| msgctxt "KDbExpression|"
-#~| msgid "%1() function requires 2 or 3 arguments."
-#~ msgctxt "KDbExpression|"
-#~ msgid "%1%2() function requires %3 or %4 argument."
-#~ msgstr "La función %1() necesita 2 o 3 argumentos."
