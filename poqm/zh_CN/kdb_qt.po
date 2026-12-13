@@ -932,13 +932,11 @@ msgid "Could not find database driver \"%1\"."
 msgstr "找不到数据库驱动“%1”。"
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
-msgstr "无法从插件文件“%2”中加载数据库驱动“%1”。"
+msgstr "无法从插件文件“%2”中加载数据库驱动“%1”。错误：“%3”"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
@@ -1329,7 +1327,3 @@ msgid ""
 "Please correct data in this record or use the \"Cancel record changes\" "
 "function."
 msgstr "请修改此记录中的数据，或使用“取消记录更改”功能。"
-
-#~ msgctxt "DriverManagerInternal|"
-#~ msgid "Could not load database driver's plugin file \"%1\"."
-#~ msgstr "无法加载数据库驱动的插件“%1”。"

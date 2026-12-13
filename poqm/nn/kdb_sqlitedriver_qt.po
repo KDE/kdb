@@ -32,26 +32,22 @@ msgstr "Ekstradresser for SQLite-tillegg"
 #: SqliteConnection.cpp:273
 #, qt-format
 msgctxt "SqliteConnection|"
-msgid ""
-"Could not delete file \"%1\". Check the file's permissions and whether it is "
-"already opened and locked by another application."
-msgstr ""
-"Klarte ikkje sletta fila «%1». Sjekk filløyva og om fila alt er open og låst "
-"av eit anna program."
+msgid "Could not delete file \"%1\". Check the file's permissions and whether it is already opened and locked by another application."
+msgstr "Klarte ikkje sletta fila «%1». Sjekk filløyva og om fila alt er open og låst av eit anna program."
 
-#: SqliteConnection.cpp:375
+#: SqliteConnection.cpp:376
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite plugin \"%1\"."
 msgstr "Klarte ikkje lasta SQLite-tillegget «%1»."
 
-#: SqliteConnection.cpp:386
+#: SqliteConnection.cpp:387
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not find SQLite plugin file \"%1\"."
 msgstr "Fann ikkje SQLite-tilleggsfila «%1»."
 
-#: SqliteConnection.cpp:401
+#: SqliteConnection.cpp:402
 #, qt-format
 msgctxt "SqliteConnection|"
 msgid "Could not load SQLite extension \"%1\"."
@@ -97,6 +93,5 @@ msgstr "Klarte ikkje endra namnet på fila «%1» til «%2»."
 #: SqliteVacuum.cpp:267
 #, qt-format
 msgctxt "SqliteVacuum|"
-msgid ""
-"The database has been compacted. Current size decreased by %1% to %2 MB."
+msgid "The database has been compacted. Current size decreased by %1% to %2 MB."
 msgstr "Databasen er no komprimert. Storleiken vart minka med %1 %, til %2 MB."

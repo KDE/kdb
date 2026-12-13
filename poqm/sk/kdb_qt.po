@@ -975,13 +975,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "Databázový ovládač \"%1\" nenájdený."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
-msgstr "Nemôžem otvoriť databázový ovládač z \"%1\" zo súboru pluginu \"%2\"."
+msgstr ""
+"Nemôžem otvoriť databázový ovládač \"%1\" zo súboru pluginu \"%2\". Chyba: "
+"\"%3\""
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
