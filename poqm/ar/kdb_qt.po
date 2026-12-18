@@ -1,8 +1,8 @@
-# SPDX-FileCopyrightText: 2025 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2025-10-05 21:18+0400\n"
+"PO-Revision-Date: 2026-12-17 10:50+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 "X-Qt-Contexts: true\n"
 
 #: expression/KDbBinaryExpression.cpp:64
@@ -958,13 +958,12 @@ msgid "Could not find database driver \"%1\"."
 msgstr "لا أجد مشغل قاعدة البيانات «%1»."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
-msgstr "لا أستطيع فتح مشغل قاعدة البيانات «%1» من ملف الملحق «%2»."
+msgstr ""
+"تعذّر فتح مشغّل قاعدة البيانات \"%1\" من ملف الملحق \"%2\". الخطأ: \"%3\""
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"

@@ -1,22 +1,22 @@
 # Simon Depiets <sdepiets@gmail.com>, 2017, 2018.
-# Xavier Besnard <xavier.besnard@kde.org>, 2020.
+# SPDX-FileCopyrightText: 2020, 2026 Xavier Besnard <xavier.besnard@kde.org>
 # Xavier Besnard <xavier.besnard@kde.org>, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdb_qt\n"
-"PO-Revision-Date: 2023-01-06 11:23+0100\n"
+"PO-Revision-Date: 2026-12-16 20:19+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: French <kde-francophone@kde.org>\n"
+"Language-Team: fr\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 22.12.0\n"
-"X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
-"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
+"X-Text-Markup: kde4\n"
 
 #: expression/KDbBinaryExpression.cpp:64
 msgctxt "KDbBinaryExpressionData|"
@@ -995,15 +995,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "Impossible de trouver le pilote de base de données « %1 »."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr ""
-"Impossible d'ouvrir le pilote de base de données « %1 » depuis le fichier de "
-"module externe « %2 »."
+"Il est impossible d'ouvrir le pilote de base de données « %1 » depuis le "
+"fichier de module externe « %2 ». Erreur : « %3 »"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
