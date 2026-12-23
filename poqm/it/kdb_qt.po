@@ -1,11 +1,11 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the kdb package.
-# Luigi Toscano <luigi.toscano@tiscali.it>, 2016, 2017, 2018, 2020.
+# SPDX-FileCopyrightText: 2016-2018, 2020, 2026 Luigi Toscano <luigi.toscano@tiscali.it>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2020-06-04 01:17+0200\n"
+"PO-Revision-Date: 2026-12-13 21:52+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 19.12.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Qt-Contexts: true\n"
 
 #: expression/KDbBinaryExpression.cpp:64
@@ -984,14 +984,13 @@ msgid "Could not find database driver \"%1\"."
 msgstr "Impossibile trovare il driver di banca dati «%1»."
 
 #: KDbDriverManager.cpp:236
-#, fuzzy, qt-format
-#| msgctxt "DriverManagerInternal|"
-#| msgid "Could not open database driver \"%1\" from plugin file \"%2\"."
+#, qt-format
 msgctxt "DriverManagerInternal|"
 msgid ""
 "Could not open database driver \"%1\" from plugin file \"%2\". Error: \"%3\""
 msgstr ""
-"Impossibile aprire il driver di banca dati «%1» dal file di estensione «%2»."
+"Impossibile aprire il driver di banca dati «%1» dal file di estensione «%2». "
+"Errore: «%3»"
 
 #: KDbField.cpp:81
 msgctxt "KDbField|"
